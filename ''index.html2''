@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeBank</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f7ff;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(90deg, #2563eb, #8b5cf6);
+            color: white;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #2563eb, #8b5cf6);
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            background: white;
+            color: #2563eb;
+            padding: 15px 35px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #eeeeff;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin: 60px 0;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #7c3aed;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        footer {
+            background: #1e1b4b;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🏦 FreeBank</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Over ons</a>
+        <a href="#">Diensten</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <h1>Welkom bij FreeBank</h1>
+    <p>vishanishaf nishu kishan jishe dishoekishoe mishakishen</p>
+
+    <a href="#" class="btn">Open gratis een rekening</a>
+</section>
+
+
+<div class="container">
+
+    <section class="cards">
+
+        <div class="card">
+            <h2>💳 Betaalrekening</h2>
+            <p>
+                Betaal eenvoudig en veilig met een moderne betaalrekening.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>💰 Sparen</h2>
+            <p>
+                Spaar voor je toekomst met FreeBank.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📱 Mobiele App</h2>
+            <p>
+                Beheer je geld altijd en overal.
+            </p>
+        </div>
+
+    </section>
+
+</div>
+
+
+<footer>
+    © 2026 FreeBank - Fictieve voorbeeldwebsite.
+</footer>
+
+
+</body>
+</html>
